@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Portal</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#1e3c72,#2a5298);
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:30px;
+        }
+
+        .container{
+            width:900px;
+            background:white;
+            border-radius:25px;
+            overflow:hidden;
+            box-shadow:0 15px 40px rgba(0,0,0,0.4);
+            animation: fade 1s ease;
+        }
+
+        @keyframes fade{
+            from{
+                opacity:0;
+                transform:translateY(40px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        .header{
+            background:linear-gradient(45deg,#ff512f,#dd2476);
+            color:white;
+            text-align:center;
+            padding:35px;
+        }
+
+        .header h1{
+            font-size:38px;
+        }
+
+        .header p{
+            margin-top:10px;
+            font-size:18px;
+        }
+
+        .profile{
+            text-align:center;
+            padding:25px;
+        }
+
+        .profile img{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            border:5px solid #2a5298;
+            object-fit:cover;
+        }
+
+        .profile h2{
+            margin-top:15px;
+            color:#333;
+        }
+
+        .details{
+            padding:30px 60px;
+        }
+
+        .details h2{
+            color:#2a5298;
+            margin-bottom:15px;
+            border-bottom:3px solid #ff512f;
+            display:inline-block;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+
+        td{
+            padding:15px;
+            font-size:17px;
+            border-bottom:1px solid #ddd;
+        }
+
+        td:first-child{
+            font-weight:bold;
+            color:#444;
+            width:35%;
+        }
+
+        .skills{
+            padding:0 60px 30px;
+        }
+
+        .skill{
+            display:inline-block;
+            background:#2a5298;
+            color:white;
+            padding:10px 18px;
+            margin:8px;
+            border-radius:20px;
+            transition:0.3s;
+        }
+
+        .skill:hover{
+            background:#ff512f;
+            transform:scale(1.1);
+            cursor:pointer;
+        }
+
+        .footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+        @media(max-width:700px){
+            .container{
+                width:100%;
+            }
+
+            .details,
+            .skills{
+                padding:20px;
+            }
+
+            .header h1{
+                font-size:28px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Student Information Portal</h1>
+        <p>Modern Student Profile Website</p>
+    </div>
+
+    <div class="profile">
+        <img src="https://via.placeholder.com/150" 
+             alt="Student Photo">
+        <h2>Manohar S</h2>
+        <p>Computer Science Student</p>
+    </div>
+
+    <div class="details">
+        <h2>Personal Details</h2>
+
+        <table>
+            <tr>
+                <td>Student ID</td>
+                <td>CS2026A001</td>
+            </tr>
+
+            <tr>
+                <td>College</td>
+                <td>ABC Engineering College</td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td>manohar@example.com</td>
+            </tr>
+
+            <tr>
+                <td>Phone</td>
+                <td>+91 9876543210</td>
+            </tr>
+
+            <tr>
+                <td>Address</td>
+                <td>Karnataka, India</td>
+            </tr>
+
+        </table>
+    </div>
+
+
+    <div class="skills">
+        <h2>Skills</h2><br>
+
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+        <span class="skill">UI/UX Design</span>
+    </div>
+
+
+    <div class="footer">
+        © 2026 Student Information Website | Designed with HTML & CSS
+    </div>
+
+</div>
+
+</body>
+</html>
